@@ -4,28 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "The Christmas Eve Feast",
-      "date": "2026-11-27",
-      "time": "18:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Silvana \u201cSilvy\u201d Gianetti (Monet) is disillusioned with her job as the Executive Chef at a swanky restaurant in New York. Growing up in a large and loving Italian-American family, Silvy is drawn to the food and comfort of her home. When her beloved Nonna suffers a minor wrist injury, Silvy is called back home to Boston's Italian North End to prepare the family's beloved \u201cFeast of the Seven Fishes\u201d Christmas Eve dinner. As she preps for the big feast, her family is joined by Ethan (McGarry), a photographer who is documenting different family traditions around town and who's become close to her Nonna. After a rocky start with Ethan, things begin to heat up as Silvy grows to appreciate the heart and soul he puts into capturing the magic of the little moments and a romance could be simmering. Every day leading up to Christmas Eve, Silvy gathers in the kitchen with her Nonna, mom and aunt to prepare the pasta, struffoli and other Italian classics near and dear to Silvy's heart. This special family time reminds her of the kind of cooking that truly brings her joy and leads Silvy to rethink where she belongs and gets a clear picture of who should be by her side.",
-      "stars": "Daniella Monet, Kevin McGarry",
-      "premiere": true,
-      "image": "images/1bit/the-christmas-eve-feast.png"
-    },
-    {
-      "title": "Return to Santa",
-      "date": "2026-11-27",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Hopeful and dreamy eight-year-old Jake (Campbell) writes a letter to Santa with all his most fantastical wishes. But when the letter gets lost in the North Pole, young Jake wakes up disappointed, and no longer a believer. Decades later Santa discovers the misplaced letter and immediately sets out to make things right. Now an adult, Jake's life is about to get turned upside down when the appearance of his childhood wishes clash with his practical life. All while his childhood best friend Julie (Boston) rather unexpectedly moved back to town. As Santa continues to check off Jake's list, Jake and Julie combine forces to anticipate each new wishes' chaotic consequences, all while growing closer to each other \u2013 and possibly leading Jake closer to his most important childhood dream.",
-      "stars": "Paul Campbell, Rachel Boston",
-      "premiere": true,
-      "image": "images/1bit/return-to-santa.png"
-    },
-    {
       "title": "The Most Wonderful Secret",
       "date": "2026-11-28",
       "time": "18:00",
