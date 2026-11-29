@@ -4,28 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "The Most Wonderful Secret",
-      "date": "2026-11-28",
-      "time": "18:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Every Christmas, a small town honors the memory of a beloved teacher who once spread joy through her \u201cSecret Norma\u201d gifts each holiday by creating a whimsical and heartfelt scavenger hunt for one worthy recipient. When burned-out art teacher Vanessa (Sursok) visits her widowed brother and niece Esther for the holidays, she is surprised to be chosen as the next \u201cSecret Norma\u201d recipient. Hoping to bring Esther some Christmas magic, Vanessa decides to help revive the town's holiday block party. Her handsome electrician neighbor Spencer (Porte) offers help with the preparations if Vanessa will help him sell his mother Norma's house. As Vanessa solves the riddles of \u201cSecret Norma\u201d and plans the block party, her passion for teaching art begins to spark along with her feelings for the charming electrician next door.",
-      "stars": "Tammin Sursok, Peter Porte",
-      "premiere": true,
-      "image": "images/1bit/the-most-wonderful-secret.png"
-    },
-    {
-      "title": "Holiday Ever After: A Disney World Wish Come True",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Lindsey (Chabert) and her extended family head to the Walt Disney World Resort\u00ae to spend a magical Christmas together. But the dream of a jolly holiday gets quickly dashed when Lindsey discovers her room is next door to Philip (Van Winkle), a disastrous first date she recently had, who's also there on a family trip. As Lindsey and Philip's paths cross throughout their stay, the frost starts to thaw as they learn they're not so different from each other after all. Thanks to some Walt Disney World magic, the holiday wish Lindsey made in Cinderella Fountain just might turn their rivalry into romance.",
-      "stars": "Lacey Chabert, Travis Van Winkle, Richard Kind, Christy Carlson Romano",
-      "premiere": true,
-      "image": "images/1bit/holiday-ever-after-a-disney-world-wish-come-true.png"
-    },
-    {
       "title": "Eight Nights for Love",
       "date": "2026-11-29",
       "time": "18:00",
