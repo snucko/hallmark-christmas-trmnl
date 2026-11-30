@@ -4,28 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "Eight Nights for Love",
-      "date": "2026-11-29",
-      "time": "18:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Hannah (King), who works for a large auction house in New York City, is excited for her best friend Ethan (Jeannotte) to return home for a visit during Hannukah and is looking forward to some much-needed time off from work That plan is short lived when Ethan shares the news that he's convinced the daughter of his wealthy boss to use Hannah's auction house to sell their family's collection of Judaica with the condition that Hannah handles the sale. Complicating her holiday further, she meets the mysterious Pearl (Felicia Shulman), who gifts her with an antique menorah that is anything but ordinary as it takes her back to a different times of her life each night of Hanukkah, with Pearl as her guide. This front row seat past moments \u2013 including some that involve Ethan \u2013 leads Hannah to reflect, break out of her comfort zone and overcome her fear of failure. Thanks to her trips through the past, and as she and Ethan spend time together in the present Hannah realizes she has feelings for him she never acknowledged. Through this journey, Hannah makes some bold decisions about her life \u2013 and love \u2013 that are sure to make this Hanukkah one to remember.",
-      "stars": "Hunter King, Dan Jeannotte",
-      "premiere": true,
-      "image": "images/1bit/eight-nights-for-love.png"
-    },
-    {
-      "title": "Miles to Christmas",
-      "date": "2026-11-29",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "When an early snowstorm sweeps through the Midwest, punctual, straight-laced \u201csuit\u201d Cassidy Fields (Williams) is forced to hitch a ride with free spirited, music loving Johanna \u201cJo\u201d Woods (Sweeney) in her bother Chase's (Lund) 18-wheeler to the nearest airport to catch another flight. However, when Jo's flight successfully takes off and Cassidy's is cancelled again at the last minute, she joins Chase on the road back to Tennessee from Chicago to make it home in time to spend Christmas with her father. Quickly, Cassidy and Chase's connection begins to spark. Through losing the car keys, stopping to partake in a Mrs. Claus parade and a surprise run-in with Jo, whose plane got grounded mid-flight due to weather, Cassidy builds bonds with both siblings as they all challenge one another's life philosophies. As the trio pushes past every obstacle, they work to embrace their differences and find that the fastest way home is when they lean on one another for help.",
-      "stars": "Ashley Williams, Steve Lund, Alison Sweeney",
-      "premiere": true,
-      "image": "images/1bit/miles-to-christmas.png"
-    },
-    {
       "title": "Mistletoe Murders",
       "date": "2026-12-03",
       "time": "20:00",
