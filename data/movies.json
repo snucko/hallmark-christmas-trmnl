@@ -4,17 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "The Snowflake Effect",
-      "date": "2026-12-04",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "When driven corporate attorney Tanya (Hemmens) rushes into a charming gift shop searching for a last-minute White Elephant gift, she crosses paths with Jason (Ghanim\u00e9), a handsome, laid-back clerk. Their brief encounter leads Tanya to purchase a beautiful antique glass snowflake which, unbeknownst to her or Jason, is a good luck charm that carries a generations-old Christmas tradition. However, since the ornament is entered into a holiday gift exchange rather than gifted with proper intention, Tanya suddenly finds herself on the receiving end of everyone else's misfortune. After Jason's Aunt Coco (Jayne Eastwood) explains the snowflake's magical lore, Tanya reluctantly teams up with Jason to track down the snowflake as it makes its way from one recipient to the next across Chicago before Christmas Day or she'll be stuck with bad luck until next Christmas. Along the way, the pair is swept into festive holiday adventures, unexpected encounters and a journey that challenges Tanya's carefully structured life. As they race against the clock to undo the snowflake's magic, Tanya and Jason's relationship turns into something more and they may find that their biggest stroke of luck was meeting each other.",
-      "stars": "Heather Hemmens, Mark Ghanim\u00e9",
-      "premiere": true,
-      "image": "images/1bit/the-snowflake-effect.png"
-    },
-    {
       "title": "A Grand Biltmore Christmas",
       "date": "2026-12-05",
       "time": "20:00",
