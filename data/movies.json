@@ -4,28 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "A Grand Biltmore Christmas",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "As Biltmore House opens for the first time on Christmas Eve 1895, 13-year-old Elizabeth and her family are holiday guests. When she notices Michael, a fellow teen caught trespassing by the staff, Elizabeth comes to his rescue by claiming to know him, much to his relief. The two share an instant connection and set out to explore Biltmore but Michael inexplicably vanishes. Twenty years later, Elizabeth (Roden) is spending Christmas at Biltmore and this time is accompanied by James (Trevena), a suitor her Aunt Maysilee (MacDowell), is keen for her to wed. When a stranger asks Elizabeth to dance at the Christmas gala she's shocked to discover it's Michael (Matter). Thrilled to reunite with her friend, she throws herself into his arms. But the world around her changes in an instant when Elizabeth is transported into the modern world with Michael, a tourist from the present day who had traveled to the past 20 years prior with the help of a magical hourglass in Biltmore's library. Now, Elizabeth and Michael must find a way to send her back to her time, while not arousing the suspicion of Michael's mother and sister during their family vacation. As Elizabeth experiences life and Christmas in the 21st century, she and Michael become close. When the time comes for her to return to 1915, Elizabeth must decide whether she'll resume the life that's been chosen for her or if her heart will lead her down a new path in the present.",
-      "stars": "Holland Roden, Niall Matter, Andie MacDowell, James Trevena",
-      "premiere": true,
-      "image": "images/1bit/a-grand-biltmore-christmas.png"
-    },
-    {
-      "title": "The Hallmark Christmas Experience: A Hometown Holiday",
-      "date": "2026-12-05",
-      "time": "22:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 60,
-      "description": "Join hosts Jonathan Bennett and Melissa Peterman and other favorite stars at Hallmark's Christmas Experience and get an exclusive look at what's coming to Hallmark in 2027.",
-      "stars": "Jonathan Bennett, Melissa Peterman",
-      "premiere": true,
-      "image": "images/1bit/the-hallmark-christmas-experience-a-hometown-holiday.png"
-    },
-    {
       "title": "An Angel in My Stocking",
       "date": "2026-12-06",
       "time": "20:00",
