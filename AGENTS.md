@@ -436,7 +436,7 @@ If Docker unavailable, templates can be tested by:
 
 ```bash
 # Navigate to project
-cd /Users/unknown1/Downloads/hallmark
+cd /Users/unknown1/Code/trmnl-plugins/hallmark
 
 # View structure
 tree -L 3
