@@ -4,17 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "An Angel in My Stocking",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Amanda (Gubelmann) and Jack (Grazzini) had a whirlwind romance and got married after knowing each other for only three months. Their first \u2013 and only \u2013 Christmas together was calamitous and was the beginning of the end to their brief marriage. Three years post-divorce and still harboring an aversion for the holiday, Amanda is heading to Vermont with her sister Lucy (Siobhan Williams) to enjoy an un-Christmasy getaway\u2026and finds that Jack is on their flight. En route, Amanda meets Margaret (Robertson), a quirky traveler who disappears without a trace and without being seen by anyone else, leaving Amanda mystified. Bad weather diverts the plane to the remote town of Pinecone Lake, leaving Amanda with the last person she wants to be stranded with \u2013 Jack. Shortly after arriving, Margaret inexplicably reappears and convinces a confused Amanda that she is in fact her guardian angel and has been her entire life. As the days leading to Christmas pass by, Amanda slowly begins to feel connected to the community and, with Margaret's guidance, sees beyond past circumstances and follows her heart to where \u2013 and with whom \u2013 she truly belongs.",
-      "stars": "Fiona Gubelmann, Marco Grazzini, Nancy Robertson",
-      "premiere": true,
-      "image": "images/1bit/an-angel-in-my-stocking.png"
-    },
-    {
       "title": "Mistletoe Murders",
       "date": "2026-12-10",
       "time": "20:00",
