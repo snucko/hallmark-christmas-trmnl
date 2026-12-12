@@ -4,17 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "Christmas in Canterbury",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Rose (Schram) arrives in Canterbury, England eager to spend the holidays with her childhood friend Asha (Sohm Kapila) as she leaves behind her hometown of Vienna, OH following the passing of her beloved Grandma Bud. Having first met in a children's choir they went on to pursue careers as choir masters. As Rose arrives Asha is put on bed rest in the final days of her pregnancy. Rose steps in when the headmistress offers her the job\u2026not realizing there was confusion over which Vienna children's choir she worked with. Rose's \u201cglass half full\u201d attitude is tested when she crosses paths with Harrison (Kemp), the traditionalist boys' choir master who has an unwavering allegiance to history and precedents. The boys' choir always performs at the annual Christmas Eve concert in Canterbury Cathedral but Rose questions why the girls don't have the opportunity. When the school's headmistress decides the two choirs should compete against each other for the honor, they get to work to prepare their students. Along the way, their rivalry sparks a romance and these two seemingly opposites from opposite sides of the pond discover they may not be so different after all.",
-      "stars": "Jessy Schram, Will Kemp",
-      "premiere": true,
-      "image": "images/1bit/christmas-in-canterbury.png"
-    },
-    {
       "title": "Snow Globe Town",
       "date": "2026-12-12",
       "time": "20:00",
