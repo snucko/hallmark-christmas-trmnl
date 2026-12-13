@@ -4,17 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "Snow Globe Town",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Inspired by Brad Paisley's song \u201cSnow Globe Town,\u201d this heartfelt holiday romance follows Emily Church (Sustad), who joins her sister Zoe and Zoe's longtime boyfriend on a Christmas getaway to Pine Grove, the town famously known as the Christmas Proposal Capital of America. Expecting to help capture a photos of Zoe's perfect engagement moment as is their family's tradition, Emily instead finds herself unexpectedly sidelined by the town's couples-only traditions and paired with Bert Baxter (Foster), a skeptical journalist researching the celebrated romantic legacy inspired by his grandfather. As Emily quietly works behind the scenes to help Zoe's proposal plans come together, she and Bert are drawn into the town's festive traditions, holiday competitions and Christmas celebrations. Along the way they discover a shared outlook on love and life that challenges both of their expectations. As old assumptions are tested and new possibilities emerge, Pine Grove reminds them that love, family and the spirit of Christmas often arrive in the most unexpected ways.",
-      "stars": "Kimberley Sustad, Scott Michael Foster",
-      "premiere": true,
-      "image": "images/1bit/snow-globe-town.png"
-    },
-    {
       "title": "Noelle Nomads",
       "date": "2026-12-13",
       "time": "20:00",
