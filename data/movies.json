@@ -4,17 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "Hearts All Aglow",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Mari (Morgan) is a fiercely intelligent music historian who manages to get an invite to the annual Christmas gala for the local music museum and has one goal: secure an interview with Tasha (Robinson Peete) the legendary Grammy award-winning singer, record producer, and museum's founder. Mari has to summon the courage to ask the mogul who rarely does interviews these days for this favor, which proves more difficult than anticipated. Also crashing the gala is Julian (Britt), a polished and perpetually busy New York attorney on a mission of his own \u2013 his late mother received the autograph of Nat King Cole on a piece of sheet music when she was a young girl and he regrettably donated this treasured piece of family history to the DuPree Museum while emotionally numb in the aftermath of his mother's death. Now his sister tells him she wants to give the framed sheet music to her daughter/his niece, who inherited her grandmother's musical talent, for Christmas and Julian is determined to bring it back home. When Mari and Julian cross paths at the gala, they ultimately team up as they look for their chance to talk to the elusive host while participating in increasingly chaotic Christmas contests whose winners will get a tour of the museum that night by Tasha herself. What neither of them expects is how their partnership deepens over the course of this unforgettable evening and leads them to discover that what they were searching for isn't necessarily what they actually need.",
-      "stars": "Mishael Morgan, B.J. Britt, Holly Robinson Peete",
-      "premiere": true,
-      "image": "images/1bit/hearts-all-aglow.png"
-    },
-    {
       "title": "Barking All the Way",
       "date": "2026-12-19",
       "time": "20:00",
