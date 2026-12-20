@@ -4,17 +4,6 @@
   "end_date": "2026-12-20",
   "movies": [
     {
-      "title": "Barking All the Way",
-      "date": "2026-12-19",
-      "time": "20:00",
-      "channel": "Hallmark Channel",
-      "duration_minutes": 120,
-      "description": "Billie (Anderson) is a workaholic realtor who heads home for Christmas but her journey is derailed after loveable, but chaotic canine named Yappy almost causes her car to crash. After talking to Yappy's owner, the mysterious, yet oddly familiar Mrs. C, Billie agrees to watch Yappy while she visits her grandchildren for the holidays. Yappy ends up playing the role of matchmaker and new best friend, pulling Billie towards her traveling contractor ex-boyfriend from high school, Hutch (Harding). Eager to move on she's determined to leave Hutch in the past, but when her mother hires him to work on their shed, she finds herself spending more time with him than she ever expected. As the holidays draw closer, Billie begins to question whether chasing her dream of becoming her firm's number one seller is truly what she wants. When the mysterious Mrs. C leaves her cabin for Billie and Hutch to breathe new life into, her answer may come sooner than expected.",
-      "stars": "Ian Harding, Tori Anderson",
-      "premiere": true,
-      "image": "images/1bit/barking-all-the-way.png"
-    },
-    {
       "title": "Save the Date for Christmas",
       "date": "2026-12-20",
       "time": "20:00",
